@@ -1,0 +1,33 @@
+{% extends 'admin_base.html' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block body %}
+
+{% block post %} PostFace {% endblock %}
+
+<div class="menu hiden" id="menu">
+    <button class="menu-text"><a href="#">Новая группа</a><i class="bi bi-file-plus"></i></button>
+    <button class="menu-text"><a href="#">Избранные</a><i class="bi bi-star"></i></button>
+    <button class="menu-text"><a href="#">Настройки</a> <i id="gearHover" class="bi bi-gear"></i></button>
+    <button id="logoutUser" class="menu-text">Выйти <i class="bi bi-box-arrow-right"></i></button>
+</div>
+<div class="containerTwo" id="containerTwo"></div>
+
+<div class="containerLogout hiden" id="containerLogout">
+    <div class="logoutMenu" id="logout">
+        <h3 style="color: white;">Вы точно хотите выйти?</h3><br>
+        <a href="{{ url_for('logout') }}" class="msgLogout" id="yesLogout"><h3 class="kokoko">Да</h3></a>
+        <button class="msgLogout" id="notLogout"><h3>Нет</h3></button>
+    </div>
+</div>
+
+
+<div class="containerHelloUser hiden" id="containerHelloUser">
+    <div class="welcome" id="welcome">
+        <h3 style="color: white;">Добро пожаловать, {{ user.LastName }}!</h3><br>
+        <button class="okHello" id="okHello"><h3>OK</h3></button>
+    </div>
+</div>
+
+{% endblock %}

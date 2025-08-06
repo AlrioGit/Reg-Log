@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Регистрация{% endblock %}
+
+{% block body %}
+<div class="container_email">
+    <div class="postface-text_email">PostFace</div>
+    <div class="box_email">
+        <form method="post">
+            <label for="input_space">Email*</label><br>
+            <input class="input_space" type="email" name="email" id="email" placeholder="Введите Email"><br>
+
+            {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <ul>
+                    {% for msg in messages %}
+                        <p class="proverka">{{ msg }}</p>
+                    {% endfor %}
+                    </ul>
+                {% endif %}
+            {% endwith %}
+
+            <input type="submit" class="btn1" onclick="CheckBox(event)" value="Отправить">
+            <p class="or-text">-----------Или-----------</p>
+            <p class="login-text">Есть аккаунт?<a href="{{ url_for('login') }}"> Войти</a></p>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

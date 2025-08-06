@@ -1,0 +1,353 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: fixed;
+    background-image: url("https://img.goodfon.ru/original/1920x1080/b/38/badfon-cherno-belyy-poloski-otrazheniya-5434.jpg");
+    height: 100%;
+}
+
+.text-post {
+    color: rgba(255, 255, 255, 0.71);
+}
+
+.box-two {
+    background-color: white;
+    width: 320px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0 10px 50px rgba(255, 255, 255, 0.44);
+}
+
+.postface-two-text {
+    position: absolute;
+    bottom: 580px;
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 10px 70px rgb(255, 255, 255);
+    z-index: 1;
+}
+
+.view-two {
+    position: absolute;
+    cursor: pointer;
+    top: 323px;
+    left: 858px;
+    color: rgb(66, 66, 66);
+    transition: color 0.3s ease;
+}
+
+.account-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.view-two:hover {
+    color: rgb(0, 0, 0);
+}
+
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.381);
+}
+
+button.bi {
+    font-size: 18px;
+    border: none;
+    color: rgb(219, 219, 219);
+    width: 40px;
+    height: 40px;
+    background: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+button.bi:hover {
+    background: rgba(70, 70, 70, 0.771);
+}
+
+.menu {
+    position: fixed;
+    right: 20px;
+    top: 50px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.1s ease;
+
+    background-color: rgb(46, 46, 46);
+    border-radius: 10px;
+    width: 250px;
+    z-index: 2000;
+}
+
+.containerTwo {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1900;
+    display: none;
+}
+
+.hiden {
+    display: none !important;
+}
+
+.menu.show {
+    max-height: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.381);
+}
+
+.menu-text {
+    width: 100%;
+    height: auto;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    justify-content: space-between ;
+}
+
+.menu-text a{
+    text-decoration: none;
+    color: white;
+}
+
+.menu-text:hover {
+    background-color: rgba(84, 84, 84, 0.568);
+}
+
+.btn-acc {
+    padding: 1px 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    box-shadow: -5px 7px 30px rgba(0, 0, 0, 0.534);
+    transition: padding 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 999999;
+}
+
+.btn-acc i {
+    color: rgb(198, 198, 198);
+    font-size: 25px;
+    position: relative;
+    bottom: 1px;
+}
+
+.btn-acc::before {
+    content: "";
+    position: absolute;
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background-color: rgba(70, 70, 70, 0.771);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.btn-acc:hover::before {
+    opacity: 1;
+}
+
+.box2 {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 8px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.381);
+    z-index: 1800;
+}
+
+#footer a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.massageIcon {
+    font-size: 20px;
+    width: 50px;
+    height: 30px;
+    border-radius: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: none;
+    transition: background 0.3s ease;
+}
+
+.plus {
+    font-size: 25px;
+}
+
+.massageIcon:first-of-type {
+    margin-left: 0;
+}
+
+.box-massage:first-of-type {
+    margin-left: 0;
+}
+
+.view-icon {
+    background-color: rgba(70, 70, 70, 0.801);
+}
+
+.containerHelloUser {
+    background-color: rgba(255, 255, 255, 0);
+    position: relative;
+    bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.658);
+    z-index: 999999;
+}
+
+.welcome {
+    background-image: url('https://99px.ru/sstorage/53/2021/12/mid_337085_234060.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 356px;
+    height: 200px;
+    border-radius: 30px;
+    border: 2px solid silver;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 10000000000;
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.237);
+}
+
+.okHello {
+    width: 140px;
+    height: 40px;
+    font-size: 18px;
+    margin-top: 20px;
+    color: white;
+    border: 2px solid silver;
+    background-color: black;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.okHello:hover {
+    transform: translateY(-3px);
+}
+
+.okHello:active {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    transform: translateX(1px);
+}
+
+.containerLogout {
+    background-color: rgba(255, 255, 255, 0);
+    position: relative;
+    bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.658);
+    z-index: 999999;
+}
+
+.logoutMenu {
+    background-image: url('https://99px.ru/sstorage/53/2021/12/mid_337085_234060.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 356px;
+    height: 200px;
+    border-radius: 30px;
+    border: 2px solid silver;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 10000000000;
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.237);
+}
+
+.msgLogout {
+    width: 140px;
+    height: 40px;
+    font-size: 18px;
+    margin-top: 10px;
+    color: white;
+    border: 2px solid silver;
+    background-color: black;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+    text-decoration: none;
+}
+
+.kokoko {
+    position: relative;
+    bottom: -4px;
+}
+
+.msgLogout:hover {
+    transform: translateY(-3px);
+}
+
+.msgLogout:active {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    transform: translateX(1px);
+}

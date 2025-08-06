@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='main_two.css') }}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body id="body">
+    <header id="header">
+        <h1 class="text-post">{% block post %} {% endblock %}</h1>
+        <div class="account-menu">
+            <button class="bi bi-camera"></button>
+            <button class="bi bi-search"></button>
+
+            <button title="Еще" id="btn-acc" class="btn-acc">
+                <i id="listMenu" class="bi bi-list"></i>
+            </button>
+            
+        </div>
+    </header>
+    {% block body %}{% endblock %}
+    <footer id="footer">
+        <div class="box-massage">
+            <a href="#">
+                <i class="bi bi-chat-text massageIcon func"></i>
+                <span class="massage">Чаты</span>
+            </a>
+        </div>
+        <div class="box-massage">
+            <a href="#">
+                <i class="bi bi-diamond-half massageIcon func"></i>
+                <span class="massage">Актуальное</span>
+            </a>
+        </div>
+        <div class="box-massage">
+            <a href="#">
+                <i class="bi bi-plus-circle massageIcon func plus"></i>
+            </a>
+        </div>
+        <div class="box-massage">
+            <a href="#">
+                <i class="bi bi-people massageIcon"></i>
+                <span class="massage">Сообщество</span>
+            </a>
+        </div>
+        <div class="box-massage">
+            <a href="#">
+                <i class="bi bi-telephone massageIcon"></i>
+                <span class="massage">Звонки</span>
+            </a>
+        </div>
+    </footer>
+    <script src="{{ url_for('static', filename='functions/function.js') }}"></script>
+</body>
+</html>

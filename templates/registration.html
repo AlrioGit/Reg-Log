@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}Регистрация{% endblock %}
+
+{% block body %}
+<div class="container">
+    <div class="postface-text">PostFace</div>
+    <div class="box">
+        <form method="post">
+            <label for="username">Имя и Фамилия*</label><br>
+            <input class="input_space" type="text" name="LastName" id="LastName" placeholder="Имя и Фамилия" value="{{LastName}}"><br>
+
+            <label for="username">Дата Рождения*</label><br>
+            <input class="input_space" type="date" name="DateBirthDay" id="DateBirthDay" value="{{DateBirthDay}}"><br>
+
+            <label for="username">Имя пользователя*</label><br>
+            <input class="input_space" type="text" name="username" id="username" placeholder="Имя пользователя" value="{{username}}"><br>
+
+            <label for="password">Пароль*</label><br>
+            <input class="input_space" type="password" name="password" id="password" placeholder="Создать пароль" value="{{password}}"><br>
+            <p class="bi-eye-slash view" id="password-view" onclick="PasswordViewQ()"></p>
+
+            {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <ul>
+                    {% for msg in messages %}
+                        <p class="proverka">{{ msg }}</p>
+                    {% endfor %}
+                    </ul>
+                {% endif %}
+            {% endwith %}
+
+            <input type="submit" class="btn1" onclick="CheckBox(event)" value="Далее">
+            <p class="or-text">-----------Или-----------</p>
+            <p class="login-text">Есть аккаунт?<a href="{{ url_for('login') }}"> Войти</a></p>
+        </form>
+    </div>
+</div>
+
+{% endblock %}
